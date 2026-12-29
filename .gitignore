@@ -1,0 +1,3 @@
+/flysky
+*.test
+coverage.out
