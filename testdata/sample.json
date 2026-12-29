@@ -1,0 +1,16 @@
+{
+  "msg": "No error",
+  "now": 1798536000000,
+  "ctime": 1798536000000,
+  "total": 8,
+  "ac": [
+    {"hex":"aaaa01","flight":" TEST01 ","r":"DEMO1","t":"A320","lat":54.75,"lon":25.3,"alt_baro":32000,"gs":425,"track":180,"baro_rate":-500,"squawk":"1234","seen_pos":1,"type":"adsb_icao","messages":50},
+    {"hex":"aaaa02","flight":"TEST02","t":"B738","lat":54.68,"lon":25.28,"alt_baro":"ground","gs":0,"seen_pos":2,"type":"adsb_icao"},
+    {"hex":"aaaa03","flight":"TEST03","t":"C172","lat":54.9,"lon":25.65,"alt_baro":4500,"gs":102.5,"track":91,"baro_rate":400,"seen_pos":3,"type":"mlat"},
+    {"hex":"aaaa04","flight":"TEST04","lat":54.7,"lon":25.2,"alt_baro":null,"seen_pos":null},
+    {"hex":"aaaa05","flight":"STALE","lat":54.8,"lon":25.3,"alt_baro":10000,"seen_pos":900},
+    {"hex":"aaaa06","flight":"NOPOS","alt_baro":9000},
+    {"hex":"aaaa07","flight":"FAR","lat":45,"lon":25,"alt_baro":20000,"seen_pos":1},
+    {"hex":"aaaa01","flight":"DUP","lat":54.8,"lon":25.3,"alt_baro":28000,"seen_pos":50}
+  ]
+}
